@@ -138,6 +138,11 @@ In the following example, we configure the OpenAPI root path to be ``/docs``:
 This will result in any of the OpenAPI endpoints being served at ``/docs`` instead of ``/schema``, e.g.,
 ``/docs/openapi.json``.
 
+The JSON schema is always available at ``$openapi_path/openapi.json``. The YAML representations,
+``$openapi_path/openapi.yaml`` and ``$openapi_path/openapi.yml``, are served by
+:class:`YamlRenderPlugin <litestar.openapi.plugins.YamlRenderPlugin>` when it is configured. See
+:ref:`openapi-schema-files` for details.
+
 Building your own OpenAPI UI Plugin
 -----------------------------------
 
